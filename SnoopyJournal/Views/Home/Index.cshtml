@@ -1,0 +1,77 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Snoopy Journal</title>
+    <style>
+            body {
+                background: linear-gradient(135deg, #FFE5F0 0%, #FFB6D9 100%);
+                font-family: 'Comic Sans MS', cursive, sans-serif;
+                min-height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: 0;
+            }
+
+            .welcome-container {
+                text-align: center;
+                background: white;
+                padding: 60px 80px;
+                border-radius: 30px;
+                box-shadow: 0 10px 40px rgba(255,105,180,0.4);
+            }
+
+            .snoopy-icon {
+                font-size: 6em;
+                margin-bottom: 20px;
+            }
+
+            h1 {
+                color: #FF69B4;
+                font-size: 3em;
+                margin-bottom: 20px;
+                text-shadow: 2px 2px #FFD700;
+            }
+
+            p {
+                color: #666;
+                font-size: 1.3em;
+                margin-bottom: 40px;
+            }
+
+            .btn-start {
+                background: linear-gradient(135deg, #FF69B4, #FF1493);
+                color: white;
+                padding: 20px 40px;
+                border: none;
+                border-radius: 30px;
+                font-size: 1.5em;
+                font-weight: bold;
+                cursor: pointer;
+                text-decoration: none;
+                display: inline-block;
+                box-shadow: 0 5px 20px rgba(255,105,180,0.5);
+                transition: transform 0.3s;
+            }
+
+                .btn-start:hover {
+                    transform: translateY(-5px);
+                }
+    </style>
+</head>
+<body>
+    <div class="welcome-container">
+        <div class="snoopy-icon">
+            <img src="~/images/snoopy.png" alt="Snoopy" style="width: 150px; height: auto;" />
+        </div>
+        <h1>Welcome to Snoopy's Journal Blog!</h1>
+        <p>Del Rosario, Divine Rose A.  BSIT 3-3</p>
+        <a href="/Journal/Add" class="btn-start">🐾 Start Writing</a>
+    </div>
+</body>
+</html>
